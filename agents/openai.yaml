@@ -1,0 +1,5 @@
+interface:
+  display_name: "PIML Power Device RUL"
+  short_description: "Design and critique PIML workflows for power-device RUL modeling."
+  default_prompt: "Use $piml-power-device-rul-modeling to audit my power-device degradation dataset and design a PIML/RUL workflow."
+
